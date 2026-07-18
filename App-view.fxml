@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox fx:id="rootContainer" xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml" fx:controller="sbu.javafx.MusicController" alignment="TOP_CENTER" spacing="30" style="-fx-padding: 30px;">
+
+    <Label text="Music Player" style="-fx-font-size: 28px; -fx-font-weight: normal;"/>
+
+    <GridPane alignment="CENTER" hgap="30" vgap="20" style="-fx-border-color: black; -fx-border-width: 1px; -fx-padding: 20px;">
+
+        <Label text="Song Title" style="-fx-font-weight: bold;" GridPane.columnIndex="0" GridPane.rowIndex="0"/>
+        <Label text="Artist Name" style="-fx-font-weight: bold;" GridPane.columnIndex="1" GridPane.rowIndex="0"/>
+        <Label text="Duration" style="-fx-font-weight: bold;" GridPane.columnIndex="2" GridPane.rowIndex="0"/>
+        <Label text="Add to Playlist" style="-fx-font-weight: bold;" GridPane.columnIndex="3" GridPane.rowIndex="0" GridPane.halignment="CENTER"/>
+        <Label text="Play" style="-fx-font-weight: bold;" GridPane.columnIndex="4" GridPane.rowIndex="0" GridPane.halignment="CENTER"/>
+
+        <Label text="Song of Dawn" GridPane.columnIndex="0" GridPane.rowIndex="1"/>
+        <Label text="Alice Johnson" GridPane.columnIndex="1" GridPane.rowIndex="1"/>
+        <Label text="03:45" GridPane.columnIndex="2" GridPane.rowIndex="1"/>
+        <Button text="Add to Playlist" onAction="#handleAddAction" userData="Song of Dawn" GridPane.columnIndex="3" GridPane.rowIndex="1"/>
+        <Button text="Play" onAction="#handlePlayAction" userData="Song of Dawn" GridPane.columnIndex="4" GridPane.rowIndex="1"/>
+
+        <Label text="Midnight Drive" GridPane.columnIndex="0" GridPane.rowIndex="2"/>
+        <Label text="The Night Owls" GridPane.columnIndex="1" GridPane.rowIndex="2"/>
+        <Label text="04:12" GridPane.columnIndex="2" GridPane.rowIndex="2"/>
+        <Button text="Add to Playlist" onAction="#handleAddAction" userData="Midnight Drive" GridPane.columnIndex="3" GridPane.rowIndex="2"/>
+        <Button text="Play" onAction="#handlePlayAction" userData="Midnight Drive" GridPane.columnIndex="4" GridPane.rowIndex="2"/>
+
+        <Label text="Echoes of You" GridPane.columnIndex="0" GridPane.rowIndex="3"/>
+        <Label text="Luna Sky" GridPane.columnIndex="1" GridPane.rowIndex="3"/>
+        <Label text="05:08" GridPane.columnIndex="2" GridPane.rowIndex="3"/>
+        <Button text="Add to Playlist" onAction="#handleAddAction" userData="Echoes of You" GridPane.columnIndex="3" GridPane.rowIndex="3"/>
+        <Button text="Play" onAction="#handlePlayAction" userData="Echoes of You" GridPane.columnIndex="4" GridPane.rowIndex="3"/>
+    </GridPane>
+
+    <HBox alignment="CENTER_LEFT" spacing="20" style="-fx-border-color: black; -fx-border-width: 1px; -fx-padding: 20px;">
+        <Label fx:id="nowPlayingLabel" text="Now Playing: -" style="-fx-font-size: 16px;" HBox.hgrow="ALWAYS" maxWidth="Infinity"/>
+        <Region HBox.hgrow="ALWAYS"/> <Button text="Open Playlist" onAction="#openPlaylistWindow" style="-fx-padding: 8px 15px;"/>
+    </HBox>
+
+</VBox>
